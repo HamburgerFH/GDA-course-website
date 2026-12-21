@@ -70,10 +70,18 @@ Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 
 ### [04.07.2026]{.crd} -- Aufgabe 2 [(20 Punkte)]{.ctl}   {.unlisted}
 
-Nachfolgend finden Sie die Aufgabenstellung.
+Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 
 ![Aufgabenstellung der Klausur vom 04.07.2026](/figs/99_ak_02_2026_07_04.png)
 
-<!--
 ![Lösung zur Klausur vom 04.07.2026](/figs/99_ak_02_2026_07_04_lsg.png)
--->
+
+
+
+### [26.09.2026]{.crd} -- Aufgabe 2 [(20 Punkte)]{.ctl}   {.unlisted}
+
+Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
+
+![Aufgabenstellung der Klausur vom 26.09.2026](/figs/99_ak_02_2026_09_26.png)
+
+![Lösung zur Klausur vom 26.09.2026](/figs/99_ak_02_2026_09_26_lsg.png)
