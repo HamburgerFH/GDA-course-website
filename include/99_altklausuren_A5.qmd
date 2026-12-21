@@ -38,8 +38,11 @@ Müsste identisch sein zu **_28.09.2024_**.
 
 ![Lösung zur Klausur vom 28.09.2024](/figs/99_ak_05_2024_09_28_lsg.png)
 
-[ACHTUNG FEHLER IN DER MUSTERLÖSUNG:]{.crd} es müsste
-$10.62 *\ [(-3)]{.crd}\ -\ 0.07 *\ 200\ =\ -45.86$ heißen !!!
+::: {.callout-important title="Fehler in der Musterlösung"}
+- **Lösung 5 b)**
+  - Falsch: [$\Delta = 10{,}62 \cdot (-2) - 0{,}07 \cdot 200 = -35{,}24$]{.crd}
+  - Richtig: [$\Delta = 10{,}62 \cdot (-3) - 0{,}07 \cdot 200 = -45{,}86$]{.ctl}
+:::
 
 
 

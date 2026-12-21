@@ -28,6 +28,23 @@ serverseitiger Zugriffsschutz. Das Quell-Repository, `search.json` und statische
 Dateien wie Bilder bleiben öffentlich. Für vertrauliche Inhalte ist ein Hoster
 mit serverseitiger Authentifizierung erforderlich.
 
+## Fehler in Altklausuren markieren
+
+Fehler in Musterlösung oder Aufgabenstellung stehen direkt unter dem betroffenen
+Bild in einer roten Box, falsch in `.crd` (rot), richtig in `.ctl` (türkis):
+
+```markdown
+::: {.callout-important title="Fehler in der Musterlösung"}
+- **Lösung 5 b)**
+  - Falsch: [$10{,}62 \cdot (-2) - \ldots$]{.crd}
+  - Richtig: [$10{,}62 \cdot (-3) - \ldots$]{.ctl}
+:::
+```
+
+Für Fehler in der Aufgabe lautet der Titel `Fehler in der Aufgabenstellung`.
+Inhalte, die wörtlich dem Studienbrief entsprechen, werden nicht als Fehler
+markiert, da danach bewertet wird.
+
 ## Notizen
 
 1. Ggfs. Code-Teile für SB 04:

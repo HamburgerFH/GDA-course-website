@@ -76,6 +76,12 @@ Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 
 ![Lösung zur Klausur vom 04.07.2026](/figs/99_ak_02_2026_07_04_lsg.png)
 
+::: {.callout-important title="Fehler in der Musterlösung"}
+- **Lösung 2 b), Signifikanzaussagen**
+  - Falsch: Vergleich mit [$p<0{,}01$ bzw. $p>0{,}01$]{.crd}
+  - Richtig: Vergleich mit dem vorgegebenen Signifikanzniveau [$0{,}03$]{.ctl}; die Aussagen bleiben gleich, z. B. Verwaltungskosten: $p = 0{,}0735 > 0{,}03$
+:::
+
 
 
 ### [26.09.2026]{.crd} -- Aufgabe 2 [(20 Punkte)]{.ctl}   {.unlisted}

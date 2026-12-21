@@ -25,9 +25,11 @@ Müsste identisch sein zu **_28.09.2024_**.
 
 ![Lösung Teil A zur Klausur vom 23.03.2024](/figs/99_ak_03_2024_03_23_A_lsg.png)
 
-[ACHTUNG FEHLER IN DER MUSTERLÖSUNG:]{.crd} es müsste **nicht**
-[Inflations]{.crd}entwicklung **sondern** [Zins]{.ctl}entwicklung heißen,
-siehe Beschriftung der Y-Achse !!!
+::: {.callout-important title="Fehler in der Musterlösung"}
+- **Lösung Teil A**
+  - Falsch: [Inflationsentwicklung]{.crd}
+  - Richtig: [Zinsentwicklung]{.ctl}, siehe Beschriftung der y-Achse
+:::
 
 ![Lösung Teil B zur Klausur vom 23.03.2024](/figs/99_ak_03_2024_03_23_B_lsg.png)
 
@@ -88,6 +90,12 @@ Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 
 ![Aufgabenstellung der Klausur vom 04.07.2026](/figs/99_ak_03_2026_07_04.png)
+
+::: {.callout-important title="Fehler in der Aufgabenstellung"}
+- **Aufgabe 3 b)**
+  - Falsch: [Philips–Shin-Test]{.crd}
+  - Richtig: [Phillips-Perron-Test]{.ctl}, wie im R-Output (`method = "pp"`); die Musterlösung nennt die dazu passenden Hypothesen ($H_0$: nicht stationär)
+:::
 
 ![Lösung zur Klausur vom 04.07.2026](/figs/99_ak_03_2026_07_04_lsg.png)
 

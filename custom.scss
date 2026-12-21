@@ -14,10 +14,20 @@
   color: #03497b; // Your hfh_TL color i.e. dark blue
 }
 
-.cdb {
+.clb {
   color: #177bb9; // Your hfh_TL color i.e. light blue
 }
 
 .crd {
   color: #D32F2F; // A standard web-safe red
+}
+
+
+.cgr {
+  color: #43A047; // kräftiges, gut lesbares Grün
+}
+
+// let .crd/.ctl recolor inline code in erratum callouts
+.crd code, .ctl code {
+  color: inherit;
 }

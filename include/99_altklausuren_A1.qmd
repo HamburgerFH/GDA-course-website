@@ -91,3 +91,9 @@ Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 ![Aufgabenstellung der Klausur vom 26.09.2026](/figs/99_ak_01_2026_09_26.png)
 
 ![Lösung zur Klausur vom 26.09.2026](/figs/99_ak_01_2026_09_26_lsg.png)
+
+::: {.callout-important title="Fehler in der Musterlösung"}
+- **Lösung 1 d)**
+  - Falsch: [Inf oder Fehler]{.crd}
+  - Richtig: [`NULL`]{.ctl}: `r` hat nur zwei Spalten, `r[2,3]` liefert in R `NULL`; erst `r[,3]` bricht mit `undefined columns selected` ab
+:::
