@@ -50,11 +50,23 @@ Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 
 
 
+### [28.06.2025]{.crd} -- Aufgabe 2 [(20 Punkte)]{.ctl}   {.unlisted}
+
+Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
+
+![Aufgabenstellung der Klausur vom 28.06.2025](/figs/99_ak_02_2025_06_28.png)
+
+![Lösung zur Klausur vom 28.06.2025](/figs/99_ak_02_2025_06_28_lsg.png)
+
+
+
 ### [27.09.2025]{.crd} -- Aufgabe 2 [(20 Punkte)]{.ctl}   {.unlisted}
 
-Nachfolgend finden Sie die Aufgabenstellung.
+Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 
 ![Aufgabenstellung der Klausur vom 27.09.2025](/figs/99_ak_02_2025_09_27.png)
+
+![Lösung zur Klausur vom 27.09.2025](/figs/99_ak_02_2025_09_27_lsg.png)
 
 
 
