@@ -4,9 +4,9 @@
 
 Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 
-![Aufgabenstellung zur Übungsklausur vom September 2023](/figs/02_ak_2023_ukl.png)
+![Aufgabenstellung zur Übungsklausur vom September 2023](/figs/99_ak_02_2023_ukl.png)
 
-![Lösung zur Übungsklausur vom September 2023](/figs/02_ak_2023_ukl_lsg.png)
+![Lösung zur Übungsklausur vom September 2023](/figs/99_ak_02_2023_ukl_lsg.png)
 
 
 
@@ -18,25 +18,25 @@ Müsste identisch sein zu **_28.09.2024_**.
 
 ### [23.03.2024]{.crd} -- Aufgabe 2 [(20 Punkte)]{.ctl} {.unlisted}
 
-![Aufgabenstellung der Klausur vom 23.03.2024](/figs/02_ak_2024_03_23.png)
+![Aufgabenstellung der Klausur vom 23.03.2024](/figs/99_ak_02_2024_03_23.png)
 
-![Lösung zur Klausur vom 23.03.2024](/figs/02_ak_2024_03_23_lsg.png)
+![Lösung zur Klausur vom 23.03.2024](/figs/99_ak_02_2024_03_23_lsg.png)
 
 
 
 ### [29.06.2024]{.crd} -- Aufgabe 2 [(20 Punkte)]{.ctl} {.unlisted}
 
-![Aufgabenstellung der Klausur vom 29.06.2024](/figs/02_ak_2024_06_29.png)
+![Aufgabenstellung der Klausur vom 29.06.2024](/figs/99_ak_02_2024_06_29.png)
 
-![Lösung zur Klausur vom 29.06.2024](/figs/02_ak_2024_06_29_lsg.png)
+![Lösung zur Klausur vom 29.06.2024](/figs/99_ak_02_2024_06_29_lsg.png)
 
 
 
 ### [28.09.2024]{.crd} -- Aufgabe 2 [(20 Punkte)]{.ctl} {.unlisted}
 
-![Aufgabenstellung der Klausur vom 28.09.2024](/figs/02_ak_2024_09_28.png)
+![Aufgabenstellung der Klausur vom 28.09.2024](/figs/99_ak_02_2024_09_28.png)
 
-![Lösung zur Klausur vom 28.09.2024](/figs/02_ak_2024_09_28_lsg.png)
+![Lösung zur Klausur vom 28.09.2024](/figs/99_ak_02_2024_09_28_lsg.png)
 
 
 
@@ -44,17 +44,29 @@ Müsste identisch sein zu **_28.09.2024_**.
 
 Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 
-![Aufgabenstellung der Klausur vom 29.03.2025](/figs/02_ak_2025_03_29.png)
+![Aufgabenstellung der Klausur vom 29.03.2025](/figs/99_ak_02_2025_03_29.png)
 
-![Lösung zur Klausur vom 29.03.2025](/figs/02_ak_2025_03_29_lsg.png)
+![Lösung zur Klausur vom 29.03.2025](/figs/99_ak_02_2025_03_29_lsg.png)
+
+
+
+### [28.06.2025]{.crd} -- Aufgabe 2 [(20 Punkte)]{.ctl}   {.unlisted}
+
+Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
+
+![Aufgabenstellung der Klausur vom 28.06.2025](/figs/99_ak_02_2025_06_28.png)
+
+![Lösung zur Klausur vom 28.06.2025](/figs/99_ak_02_2025_06_28_lsg.png)
 
 
 
 ### [27.09.2025]{.crd} -- Aufgabe 2 [(20 Punkte)]{.ctl}   {.unlisted}
 
-Nachfolgend finden Sie die Aufgabenstellung.
+Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 
-![Aufgabenstellung der Klausur vom 27.09.2025](/figs/02_ak_2025_09_27.png)
+![Aufgabenstellung der Klausur vom 27.09.2025](/figs/99_ak_02_2025_09_27.png)
+
+![Lösung zur Klausur vom 27.09.2025](/figs/99_ak_02_2025_09_27_lsg.png)
 
 
 
@@ -62,18 +74,32 @@ Nachfolgend finden Sie die Aufgabenstellung.
 
 Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 
-![Aufgabenstellung der Klausur vom 28.03.2026](/figs/02_ak_2026_03_28.png)
+![Aufgabenstellung der Klausur vom 28.03.2026](/figs/99_ak_02_2026_03_28.png)
 
-![Lösung zur Klausur vom 28.03.2026](/figs/02_ak_2026_03_28_lsg.png)
+![Lösung zur Klausur vom 28.03.2026](/figs/99_ak_02_2026_03_28_lsg.png)
 
 
 
 ### [04.07.2026]{.crd} -- Aufgabe 2 [(20 Punkte)]{.ctl}   {.unlisted}
 
-Nachfolgend finden Sie die Aufgabenstellung.
+Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
 
-![Aufgabenstellung der Klausur vom 04.07.2026](/figs/02_ak_2026_07_04.png)
+![Aufgabenstellung der Klausur vom 04.07.2026](/figs/99_ak_02_2026_07_04.png)
 
-<!--
-![Lösung zur Klausur vom 04.07.2026](/figs/02_ak_2026_07_04_lsg.png)
--->
+![Lösung zur Klausur vom 04.07.2026](/figs/99_ak_02_2026_07_04_lsg.png)
+
+::: {.callout-important title="Fehler in der Musterlösung"}
+- **Lösung 2 b), Signifikanzaussagen**
+  - Falsch: Vergleich mit [$p<0{,}01$ bzw. $p>0{,}01$]{.crd}
+  - Richtig: Vergleich mit dem vorgegebenen Signifikanzniveau [$0{,}03$]{.ctl}; die Aussagen bleiben gleich, z. B. Verwaltungskosten: $p = 0{,}0735 > 0{,}03$
+:::
+
+
+
+### [26.09.2026]{.crd} -- Aufgabe 2 [(20 Punkte)]{.ctl}   {.unlisted}
+
+Nachfolgend finden Sie die Aufgabenstellung und die dazugehörige Musterlösung.
+
+![Aufgabenstellung der Klausur vom 26.09.2026](/figs/99_ak_02_2026_09_26.png)
+
+![Lösung zur Klausur vom 26.09.2026](/figs/99_ak_02_2026_09_26_lsg.png)
